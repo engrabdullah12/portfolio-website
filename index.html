@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Portfolio of Muhammad Abdullah - AI Automation Engineer & Python Developer specializing in Voice AI agents, WhatsApp bots, and intelligent workflow automation (n8n, Make.com, Retell AI).">
+    <meta name="keywords"
+        content="Muhammad Abdullah, AI Automation Engineer, Python Developer, Voice AI Agent, Retell AI, n8n, WhatsApp Bot, Make.com, GoHighLevel, Chatbot, Multan, Pakistan">
+    <meta name="author" content="Muhammad Abdullah">
+    <title>Muhammad Abdullah | AI Automation Engineer & Python Developer</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Background Canvas/Overlay for glow effects -->
+    <div class="bg-glow-container">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+        <div class="glow-orb orb-3"></div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-accent">&lt;</span>M.Abdullah<span class="logo-accent"> /&gt;</span>
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link btn-nav">Get In Touch</a>
+            </nav>
+
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Navigation Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="hero-tag">
+                        <span class="tag-pulse"></span> Available for Projects & Freelance
+                    </div>
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="highlight-text">Muhammad Abdullah</span>
+                    </h1>
+                    <h2 class="hero-subtitle">
+                        I am a <span id="typing-text"></span><span class="typing-cursor">|</span>
+                    </h2>
+                    <p class="hero-description">
+                        Computer Engineer specializing in AI and Automation. I design and build intelligent voice
+                        agents, WhatsApp bots, and autonomous workflows using tools like <strong>Retell AI, n8n,
+                            Make.com, and Python</strong> to streamline business operations and drive real-world impact.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary glow-button">
+                            View My Work
+                            <svg class="btn-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                            </svg>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            Let's Connect
+                        </a>
+                    </div>
+                    <div class="hero-socials">
+                        <a href="mailto:abdullahkhan678678@gmail.com" class="social-link" title="Email">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                                </path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                        </a>
+                        <a href="https://github.com" target="_blank" class="social-link" title="GitHub">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                                </path>
+                            </svg>
+                        </a>
+                        <a href="https://linkedin.com" target="_blank" class="social-link" title="LinkedIn">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                                </path>
+                                <rect x="2" y="9" width="4" height="12"></rect>
+                                <circle cx="4" cy="4" r="2"></circle>
+                            </svg>
+                        </a>
+                        <a href="tel:+923027435603" class="social-link" title="Phone">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                                </path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-visual-wrapper">
+                    <div class="hero-visual">
+                        <!-- AI Nodes Animation Panel -->
+                        <div class="ai-visual-box">
+                            <div class="pulse-ring container-ring"></div>
+                            <div class="pulse-ring container-ring-2"></div>
+
+                            <!-- Dynamic Workflow Visualizer (SVG) -->
+                            <svg class="workflow-svg" viewBox="0 0 400 400" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <!-- Nodes -->
+                                <circle cx="200" cy="200" r="45" class="svg-node core-node" />
+                                <circle cx="80" cy="120" r="25" class="svg-node node-voice" />
+                                <circle cx="320" cy="120" r="25" class="svg-node node-n8n" />
+                                <circle cx="100" cy="280" r="25" class="svg-node node-whatsapp" />
+                                <circle cx="300" cy="280" r="25" class="svg-node node-python" />
+
+                                <!-- Connecting lines -->
+                                <path d="M 200 200 L 80 120" class="svg-edge edge-1" />
+                                <path d="M 200 200 L 320 120" class="svg-edge edge-2" />
+                                <path d="M 200 200 L 100 280" class="svg-edge edge-3" />
+                                <path d="M 200 200 L 300 280" class="svg-edge edge-4" />
+
+                                <path d="M 80 120 L 320 120" class="svg-edge-outer edge-5" />
+                                <path d="M 100 280 L 300 280" class="svg-edge-outer edge-6" />
+
+                                <!-- Floating symbols representing automation -->
+                                <g class="floating-item voice-mic">
+                                    <circle cx="80" cy="120" r="12" fill="rgba(0, 242, 254, 0.2)" />
+                                    <!-- Mic Path -->
+                                    <path d="M77 114 v6 a3 3 0 0 0 6 0 v-6 z" stroke="#00f2fe" stroke-width="1.5"
+                                        fill="none" />
+                                    <path d="M74 117 a6 6 0 0 0 12 0" stroke="#00f2fe" stroke-width="1.5" fill="none" />
+                                    <path d="M80 123 v3" stroke="#00f2fe" stroke-width="1.5" />
+                                </g>
+
+                                <g class="floating-item n8n-node">
+                                    <circle cx="320" cy="120" r="12" fill="rgba(242, 102, 116, 0.2)" />
+                                    <rect x="315" y="113" width="10" height="10" rx="2" stroke="#f26674"
+                                        stroke-width="1.5" fill="none" />
+                                    <circle cx="320" cy="125" r="2.5" fill="#f26674" />
+                                </g>
+
+                                <g class="floating-item whatsapp-node">
+                                    <circle cx="100" cy="280" r="12" fill="rgba(37, 211, 102, 0.2)" />
+                                    <path d="M96 276 a5 5 0 0 1 8 5 l-1 2.5 l2.5 -1 a5 5 0 0 1 -9.5 -6.5"
+                                        stroke="#25D366" stroke-width="1.5" fill="none" />
+                                </g>
+
+                                <g class="floating-item python-node">
+                                    <circle cx="300" cy="280" r="12" fill="rgba(255, 212, 59, 0.2)" />
+                                    <path d="M296 276 h4 v4 h-4 z" fill="#ffd43b" opacity="0.8" />
+                                    <path d="M300 280 h4 v4 h-4 z" fill="#306998" opacity="0.8" />
+                                </g>
+
+                                <!-- Core Pulse Text/Graphics -->
+                                <text x="200" y="205" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif"
+                                    font-size="12" font-weight="bold" fill="#ffffff" class="core-text">AI CORE</text>
+                            </svg>
+
+                            <!-- Floating Card Overlay representing live statistics -->
+                            <div class="floating-stats-card">
+                                <div class="stat-icon">⚡</div>
+                                <div class="stat-content">
+                                    <span class="stat-label">Workflows Built</span>
+                                    <span class="stat-value">25+ Active</span>
+                                </div>
+                            </div>
+
+                            <div class="floating-stats-card stats-card-2">
+                                <div class="stat-icon">🎙️</div>
+                                <div class="stat-content">
+                                    <span class="stat-label">Voice Agent APIs</span>
+                                    <span class="stat-value">Vapi & Retell</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="scroll-indicator">
+                <a href="#about" aria-label="Scroll Down">
+                    <span class="mouse-icon">
+                        <span class="mouse-wheel"></span>
+                    </span>
+                </a>
+            </div>
+        </section>
+
+        <!-- About & Overview Section -->
+        <section id="about" class="about-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-subtitle">Introduce</span>
+                    <h2 class="section-title">About Me</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-text-content">
+                        <h3>Pioneering Intelligent Workflows</h3>
+                        <p class="lead-text">
+                            I am a Computer Engineer specializing in AI and Automation, with hands-on experience
+                            building intelligent voice agents, custom chatbots, and scalable backend services.
+                        </p>
+                        <p>
+                            Through my education at Bahauddin Zakariya University and professional exploration, I've
+                            developed a passion for streamlining business processes. I bridge the gap between artificial
+                            intelligence models and practical business operations, making systems more responsive,
+                            automated, and human-like.
+                        </p>
+
+                        <div class="personal-info-grid">
+                            <div class="info-item">
+                                <span class="info-label">Email:</span>
+                                <span class="info-value"><a
+                                        href="mailto:abdullahkhan678678@gmail.com">abdullahkhan678678@gmail.com</a></span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Phone:</span>
+                                <span class="info-value"><a href="tel:+923027435603">+92 302 7435603</a></span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Location:</span>
+                                <span class="info-value">Multan, Pakistan</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Degree:</span>
+                                <span class="info-value">Bachelor of Computer Engineering</span>
+                            </div>
+                        </div>
+
+                        <div class="certifications-box">
+                            <h4>Certifications & Experience</h4>
+                            <ul class="cert-list">
+                                <li>
+                                    <span class="cert-icon">🏆</span>
+                                    <div>
+                                        <strong>Web-Development Certification</strong>
+                                        <span class="cert-issuer">NAVTTAC Pakistan</span>
+                                    </div>
+                                </li>
+                                <li>
+                                    <span class="cert-icon">⚙️</span>
+                                    <div>
+                                        <strong>AI & ML Intern</strong>
+                                        <span class="cert-issuer">CodeAlfa</span>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="about-cards">
+                        <!-- Custom designed cards summarizing Abdullah's profile -->
+                        <div class="feature-card">
+                            <div class="feature-icon bg-cyan-glow">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                                </svg>
+                            </div>
+                            <h3>Conversational AI</h3>
+                            <p>Developing human-like Voice AI agents and WhatsApp chatbots to manage leads, support
+                                customers, and book appointments autonomously.</p>
+                        </div>
+
+                        <div class="feature-card">
+                            <div class="feature-icon bg-purple-glow">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                                </svg>
+                            </div>
+                            <h3>Workflow Automation</h3>
+                            <p>Designing workflows using n8n and Make.com to integrate diverse SaaS platforms, sync
+                                Google Sheets, route leads, and automate notifications.</p>
+                        </div>
+
+                        <div class="feature-card">
+                            <div class="feature-icon bg-blue-glow">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z"></path>
+                                    <line x1="16" y1="8" x2="2" y2="22"></line>
+                                    <line x1="17.5" y1="15" x2="9" y2="15"></line>
+                                </svg>
+                            </div>
+                            <h3>Python Programming</h3>
+                            <p>Writing robust Python services, integrating APIs, using LLMs, embedding Gemini API, and
+                                building complex automation logic.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-subtitle">Stack</span>
+                    <h2 class="section-title">Technical Skills</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Skill Column 1: Voice AI & Conversational -->
+                    <div class="skill-category-card">
+                        <div class="category-header">
+                            <span class="cat-icon">🎙️</span>
+                            <h3>Voice AI & Conversational</h3>
+                        </div>
+                        <div class="skill-items-list">
+                            <div class="skill-tag-item">Voice AI Agents</div>
+                            <div class="skill-tag-item">Retell AI</div>
+                            <div class="skill-tag-item">Vapi.AI</div>
+                            <div class="skill-tag-item">Twilio Integrations</div>
+                            <div class="skill-tag-item">Ollama</div>
+                            <div class="skill-tag-item">Google STT & TTS</div>
+                            <div class="skill-tag-item">Gemini API</div>
+                            <div class="skill-tag-item">Custom Chatbots</div>
+                        </div>
+                    </div>
+
+                    <!-- Skill Column 2: Automation & Integrations -->
+                    <div class="skill-category-card">
+                        <div class="category-header">
+                            <span class="cat-icon">⚡</span>
+                            <h3>Workflow & Integration</h3>
+                        </div>
+                        <div class="skill-items-list">
+                            <div class="skill-tag-item">n8n Automation</div>
+                            <div class="skill-tag-item">Make.com</div>
+                            <div class="skill-tag-item">GoHighLevel (GHL)</div>
+                            <div class="skill-tag-item">Calendar Integrations</div>
+                            <div class="skill-tag-item">API Integrations</div>
+                            <div class="skill-tag-item">Lead Routing & Sync</div>
+                            <div class="skill-tag-item">Webhook Handling</div>
+                        </div>
+                    </div>
+
+                    <!-- Skill Column 3: Programming & Frameworks -->
+                    <div class="skill-category-card">
+                        <div class="category-header">
+                            <span class="cat-icon">💻</span>
+                            <h3>Programming & Frameworks</h3>
+                        </div>
+                        <div class="skill-items-list">
+                            <div class="skill-tag-item">Python Programming</div>
+                            <div class="skill-tag-item">Flutter Framework</div>
+                            <div class="skill-tag-item">Web Development</div>
+                            <div class="skill-tag-item">Application Development</div>
+                            <div class="skill-tag-item">SQL / Databases</div>
+                            <div class="skill-tag-item">Git / Version Control</div>
+                            <div class="skill-tag-item">Vercel Deployment</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience & Education Section -->
+        <section id="experience" class="experience-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-subtitle">Journey</span>
+                    <h2 class="section-title">Experience & Education</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="timeline-container">
+                    <div class="timeline-line"></div>
+
+                    <!-- Professional Experience 1 -->
+                    <div class="timeline-item timeline-left animate-on-scroll">
+                        <div class="timeline-badge badge-work">💼</div>
+                        <div class="timeline-content card-glow-hover">
+                            <span class="timeline-date">Professional Work</span>
+                            <h3 class="timeline-title">AI Chatbot & Calendar Automation</h3>
+                            <h4 class="timeline-org">GoHighLevel + n8n</h4>
+                            <p class="timeline-description">
+                                Designed and deployed a customized AI chatbot integrated with GoHighLevel and n8n to
+                                automate complex client appointment scheduling across 10 separate Google calendars,
+                                resolving conflict issues and reducing manual scheduling efforts.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Professional Experience 2 -->
+                    <div class="timeline-item timeline-right animate-on-scroll">
+                        <div class="timeline-badge badge-work">💼</div>
+                        <div class="timeline-content card-glow-hover">
+                            <span class="timeline-date">Professional Work</span>
+                            <h3 class="timeline-title">CV Screening & Hiring Automation</h3>
+                            <h4 class="timeline-org">n8n Workflow Engine</h4>
+                            <p class="timeline-description">
+                                Created an AI-powered end-to-end automation workflow to ingest job applications, parse
+                                CVs, evaluate candidate credentials against scoring criteria, and schedule interviews
+                                automatically, creating a streamlined recruitment funnel.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Education 1 -->
+                    <div class="timeline-item timeline-left animate-on-scroll">
+                        <div class="timeline-badge badge-edu">🎓</div>
+                        <div class="timeline-content card-glow-hover">
+                            <span class="timeline-date">2021 - 2025</span>
+                            <h3 class="timeline-title">Bachelor of Computer Engineering</h3>
+                            <h4 class="timeline-org">Bahauddin Zakariya University, Multan</h4>
+                            <p class="timeline-description">
+                                Deep dive into computer networks, database systems, software engineering, and artificial
+                                intelligence.
+                            </p>
+                            <div class="timeline-details">
+                                <strong>Thesis:</strong> "Augmented Reality in E-Commerce" - Designed, tested, and
+                                optimized an AR prototype to display interactive products, ensuring strict compliance
+                                with engineering industry standards.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Education 2 -->
+                    <div class="timeline-item timeline-right animate-on-scroll">
+                        <div class="timeline-badge badge-edu">🎓</div>
+                        <div class="timeline-content card-glow-hover">
+                            <span class="timeline-date">2019 - 2021</span>
+                            <h3 class="timeline-title">Higher Secondary Education</h3>
+                            <h4 class="timeline-org">Rise College Of Science and Technology, Multan</h4>
+                            <p class="timeline-description">
+                                Completed pre-engineering courses with focus on Mathematics, Physics, and Computer
+                                Studies.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-subtitle">Portfolio</span>
+                    <h2 class="section-title">Featured Projects</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <!-- Projects Filter Controls -->
+                <div class="filter-wrapper">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="voice">Voice AI</button>
+                    <button class="filter-btn" data-filter="chatbots">Chatbots & WhatsApp</button>
+                    <button class="filter-btn" data-filter="workflows">Automation & n8n</button>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="projects-grid" id="projectsGrid">
+                    <!-- Project 1: Voice AI Agent (Retell Style) -->
+                    <div class="project-card animate-on-scroll" data-category="voice">
+                        <div class="project-card-glow"></div>
+                        <div class="project-body">
+                            <div class="project-badge">Voice AI</div>
+                            <h3 class="project-title">Voice AI Agent for Lead Qualification</h3>
+                            <p class="project-desc">
+                                Built an interactive conversational voice AI using Twilio and Omnidim (Retell-style
+                                setup) designed for screening leads, answering FAQs, and triggering instant automated
+                                CRM syncs through Make.com webhooks.
+                            </p>
+                            <div class="project-tags">
+                                <span>Retell AI</span>
+                                <span>Twilio</span>
+                                <span>Make.com</span>
+                                <span>APIs</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: Appointment Booking Voice Agent -->
+                    <div class="project-card animate-on-scroll" data-category="voice">
+                        <div class="project-card-glow"></div>
+                        <div class="project-body">
+                            <div class="project-badge">Voice AI</div>
+                            <h3 class="project-title">AI Appointment Booking Voice Agent</h3>
+                            <p class="project-desc">
+                                Engineered a voice-enabled booking assistant simulating Retell AI patterns. The agent
+                                interacts with callers in real-time, finds empty slots on Google Calendar, locks dates
+                                via Make.com, and sends instant calendar invitations.
+                            </p>
+                            <div class="project-tags">
+                                <span>Voice AI</span>
+                                <span>Make.com</span>
+                                <span>Google Calendar</span>
+                                <span>Python</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: WhatsApp Customer Support Bot -->
+                    <div class="project-card animate-on-scroll" data-category="chatbots">
+                        <div class="project-card-glow"></div>
+                        <div class="project-body">
+                            <div class="project-badge">Chatbots</div>
+                            <h3 class="project-title">WhatsApp Bot for Lead & Query Management</h3>
+                            <p class="project-desc">
+                                Developed an automated WhatsApp conversational chatbot in Python. Features automated
+                                keyword triggers, dynamic reply logic, Google Sheets logging, and instant escalation to
+                                human customer support agents.
+                            </p>
+                            <div class="project-tags">
+                                <span>Python</span>
+                                <span>WhatsApp API</span>
+                                <span>Chatbot</span>
+                                <span>Automation</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4: Candidate Hiring and CV Screening Workflow -->
+                    <div class="project-card animate-on-scroll" data-category="workflows">
+                        <div class="project-card-glow"></div>
+                        <div class="project-body">
+                            <div class="project-badge">Workflows</div>
+                            <h3 class="project-title">AI Candidate Hiring & CV Screening</h3>
+                            <p class="project-desc">
+                                Designed a smart HR automation funnel in n8n. Parses resume uploads using LLMs, grades
+                                applicants based on specific job profiles, updates tracking sheets, and generates custom
+                                email rejection/interview alerts.
+                            </p>
+                            <div class="project-tags">
+                                <span>n8n</span>
+                                <span>LLMs</span>
+                                <span>Prompt Eng.</span>
+                                <span>Workflows</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 5: Conversational Telegram Bot -->
+                    <div class="project-card animate-on-scroll" data-category="chatbots">
+                        <div class="project-card-glow"></div>
+                        <div class="project-body">
+                            <div class="project-badge">Chatbots</div>
+                            <h3 class="project-title">Gemini Conversational Telegram Bot</h3>
+                            <p class="project-desc">
+                                Programmed a voice-and-text Telegram chat agent utilizing the Gemini API. Supports voice
+                                note transcription, conversational responses, and general AI utility assistance directly
+                                in the chat interface.
+                            </p>
+                            <div class="project-tags">
+                                <span>Gemini API</span>
+                                <span>Telegram API</span>
+                                <span>Python</span>
+                                <span>TTS/STT</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 6: LinkedIn Automated Post Generator -->
+                    <div class="project-card animate-on-scroll" data-category="workflows">
+                        <div class="project-card-glow"></div>
+                        <div class="project-body">
+                            <div class="project-badge">Workflows</div>
+                            <h3 class="project-title">AI LinkedIn Post Creator & Scheduler</h3>
+                            <p class="project-desc">
+                                Created an automation script that crawls trending tech themes, uses AI to formulate
+                                highly engaging technical LinkedIn posts, formats code snippets, and publishes or
+                                schedules them via Make.com.
+                            </p>
+                            <div class="project-tags">
+                                <span>LLMs</span>
+                                <span>Automation</span>
+                                <span>Make.com</span>
+                                <span>APIs</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 7: Physiotherapy AI Assistant -->
+                    <div class="project-card animate-on-scroll" data-category="chatbots">
+                        <div class="project-card-glow"></div>
+                        <div class="project-body">
+                            <div class="project-badge">AI Assistant</div>
+                            <h3 class="project-title">AI Assistant for Physiotherapists</h3>
+                            <p class="project-desc">
+                                Designed an specialized AI assistant designed to extract patient history, match symptoms
+                                against clinical data models, recommend tailored therapy exercises, and export formatted
+                                assessment reports automatically.
+                            </p>
+                            <div class="project-tags">
+                                <span>Python</span>
+                                <span>Gemini API</span>
+                                <span>Data Handling</span>
+                                <span>PDF Gen</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 8: Inventory tracking alert agent -->
+                    <div class="project-card animate-on-scroll" data-category="workflows">
+                        <div class="project-card-glow"></div>
+                        <div class="project-body">
+                            <div class="project-badge">Workflows</div>
+                            <h3 class="project-title">Autonomous Inventory Alert Agent</h3>
+                            <p class="project-desc">
+                                Programmed a Python alert agent that monitors e-commerce stock levels. Automatically
+                                fires Slack, WhatsApp, or email notifications whenever critical thresholds are crossed
+                                to prevent out-of-stock scenarios.
+                            </p>
+                            <div class="project-tags">
+                                <span>Python</span>
+                                <span>APIs</span>
+                                <span>Alerting</span>
+                                <span>Automation</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-subtitle">Collaborate</span>
+                    <h2 class="section-title">Get In Touch</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Contact Cards Details -->
+                    <div class="contact-info">
+                        <h3>Let's build something awesome together!</h3>
+                        <p>
+                            If you're looking to automate your business operations, design AI voice agents, connect SaaS
+                            applications via webhooks, or construct robust Python backends, drop me a message. I'm
+                            always open to new freelance projects or permanent roles.
+                        </p>
+
+                        <div class="contact-details-list">
+                            <div class="contact-card-detail">
+                                <div class="detail-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path
+                                            d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                                        </path>
+                                        <polyline points="22,6 12,13 2,6"></polyline>
+                                    </svg>
+                                </div>
+                                <div class="detail-content">
+                                    <span>Email Me</span>
+                                    <a href="mailto:abdullahkhan678678@gmail.com">abdullahkhan678678@gmail.com</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-card-detail">
+                                <div class="detail-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path
+                                            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                                        </path>
+                                    </svg>
+                                </div>
+                                <div class="detail-content">
+                                    <span>Call / WhatsApp</span>
+                                    <a href="tel:+923027435603">+92 302 7435603</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-card-detail">
+                                <div class="detail-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                        <circle cx="12" cy="10" r="3"></circle>
+                                    </svg>
+                                </div>
+                                <div class="detail-content">
+                                    <span>Location</span>
+                                    <p>Multan, Pakistan</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form Box -->
+                    <div class="contact-form-card">
+                        <form id="contactForm" action="https://formspree.io/f/placeholder_id" method="POST">
+                            <div class="form-group">
+                                <label for="formName" class="form-label">Full Name</label>
+                                <input type="text" id="formName" name="name" class="form-input" placeholder="Your Name"
+                                    required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="formEmail" class="form-label">Email Address</label>
+                                <input type="email" id="formEmail" name="_replyto" class="form-input"
+                                    placeholder="name@domain.com" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="formSubject" class="form-label">Subject</label>
+                                <input type="text" id="formSubject" name="subject" class="form-input"
+                                    placeholder="How can I help you?" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="formMessage" class="form-label">Message</label>
+                                <textarea id="formMessage" name="message" class="form-input form-textarea"
+                                    placeholder="Describe your project, timeline, or requirements..."
+                                    required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block glow-button">
+                                Send Message
+                                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                                </svg>
+                            </button>
+
+                            <div class="form-status" id="formStatus"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <p class="copyright">&copy; 2026 Muhammad Abdullah. All rights reserved.</p>
+            <p class="footer-built-with">Let's Connect and Build Something Amazing!</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTopBtn" aria-label="Scroll to top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </button>
+
+    <!-- Custom JS Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>
