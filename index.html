@@ -3,643 +3,586 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Muhammad Abdullah - AI Automation Engineer & Python Developer. Building high-impact Voice AI Agents, WhatsApp Chatbots, n8n Workflows, and Custom Backend Systems.">
-    <meta name="keywords" content="Muhammad Abdullah, AI Automation Engineer, Python Developer, Voice AI Agent, Retell AI, n8n, WhatsApp Bot, Make.com, GoHighLevel, Chatbot, Multan, Pakistan">
-    <meta name="author" content="Muhammad Abdullah">
-    <title>Muhammad Abdullah | AI Automation Engineer & Python Developer</title>
-    <!-- Google Fonts -->
+    <meta name="description" content="Muhammad Abdullah - AI Automation Engineer & Python Developer. Building Voice AI Agents, WhatsApp Bots, n8n Workflows, and custom Python systems.">
+    <title>Muhammad Abdullah | AI Automation Engineer</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <!-- Custom CSS -->
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;0,900;1,700;1,900&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <!-- Background Ambient Glow Overlay -->
-    <div class="bg-glow-container">
-        <div class="glow-orb orb-cyan"></div>
-        <div class="glow-orb orb-indigo"></div>
-    </div>
 
-    <!-- Sticky Navigation Header -->
-    <header class="navbar">
-        <div class="nav-container">
-            <a href="#" class="logo">
-                <span class="logo-accent">&lt;</span>M.Abdullah<span class="logo-accent"> /&gt;</span>
-                <span class="status-badge"><span class="status-pulse"></span> Available for Work</span>
+    <!-- ===================== NAVBAR ===================== -->
+    <header class="navbar-wrapper">
+        <nav class="navbar" id="navbar">
+            <a href="#hero" class="nav-logo">
+                <svg class="logo-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                    <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                    <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                </svg>
+                <span>MUHAMMAD ABDULLAH</span>
             </a>
-            
-            <nav class="nav-menu" id="navMenu">
-                <a href="#services" class="nav-link">SERVICES</a>
-                <a href="#benefits" class="nav-link">BENEFITS</a>
-                <a href="#process" class="nav-link">PROCESS</a>
-                <a href="#work" class="nav-link">WORK</a>
-                <a href="#tech" class="nav-link">TECH STACK</a>
-                <a href="#faq" class="nav-link">FAQ</a>
-                <a href="#contact" class="btn btn-nav glow-button">BOOK A CALL</a>
-            </nav>
-
-            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Navigation Menu">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
+            <div class="nav-links" id="navLinks">
+                <a href="#services">SERVICES</a>
+                <a href="#benefits">BENEFITS</a>
+                <a href="#process">PROCESS</a>
+                <a href="#work">WORK</a>
+                <a href="#testimonials">CLIENTS</a>
+                <a href="#contact">CONTACT</a>
+            </div>
+            <a href="#contact" class="nav-cta">BOOK A CALL</a>
+            <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
             </button>
-        </div>
+        </nav>
     </header>
 
-    <main>
-        <!-- Hero Section -->
-        <section id="hero" class="hero-section">
-            <div class="hero-container">
-                <div class="hero-tag">
-                    <span class="tag-icon">⚡</span> POWERED BY AI & AUTOMATION
-                </div>
-                <h1 class="hero-title">
-                    <span class="highlight-text">AI Automation</span> That Saves Time, Cuts Costs, and Drives Growth.
-                </h1>
-                <p class="hero-subtitle">
-                    Automate your workflows, customer interactions, and scheduling so you can focus on scaling what really matters.
-                </p>
-                <div class="hero-actions">
-                    <a href="#contact" class="btn btn-primary glow-button btn-lg">
-                        SCHEDULE A STRATEGY CALL
-                        <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
-                        </svg>
-                    </a>
-                    <a href="#work" class="btn btn-secondary btn-lg">
-                        EXPLORE CASE STUDIES
-                    </a>
-                </div>
+    <!-- ===================== HERO ===================== -->
+    <section id="hero" class="hero">
+        <div class="hero-glow-orb orb1"></div>
+        <div class="hero-glow-orb orb2"></div>
+        <div class="hero-inner">
+            <div class="hero-badge">Powered by AI & Automation</div>
+            <h1 class="hero-title">
+                <span class="hero-highlight">AI Automation</span> That Saves Time,<br>
+                Cuts Costs, and Drives Growth.
+            </h1>
+            <p class="hero-subtitle">Automate your workflows, customer interactions, and scheduling so you can focus on what really matters.</p>
+            <a href="#contact" class="btn-primary hero-cta">VIEW SERVICES</a>
 
-                <!-- 3 Hero Metric Callout Cards -->
-                <div class="hero-metrics-grid">
-                    <div class="metric-card">
-                        <div class="metric-avatar">👤</div>
-                        <p class="metric-quote">"Saved clients 20+ hours weekly in appointment booking across calendars."</p>
-                    </div>
-                    <div class="metric-card">
-                        <div class="metric-avatar">👤</div>
-                        <p class="metric-quote">"Cut CV screening & hiring workload by 90% using custom n8n LLM workflows."</p>
-                    </div>
-                    <div class="metric-card">
-                        <div class="metric-avatar">👤</div>
-                        <p class="metric-quote">"Increased customer lead response speed to under 10 seconds via WhatsApp AI."</p>
-                    </div>
+            <!-- 3 testimonial/metric cards below hero CTA -->
+            <div class="hero-cards">
+                <div class="hero-card">
+                    <img src="https://i.pravatar.cc/48?img=11" alt="Client">
+                    <p>"Saved 20+ hours weekly in appointment booking across multiple calendars."</p>
+                </div>
+                <div class="hero-card">
+                    <img src="https://i.pravatar.cc/48?img=23" alt="Client">
+                    <p>"Cut CV screening workload by 90% using n8n LLM workflows."</p>
+                </div>
+                <div class="hero-card">
+                    <img src="https://i.pravatar.cc/48?img=47" alt="Client">
+                    <p>"Increased lead response speed to under 10 seconds via WhatsApp AI."</p>
                 </div>
             </div>
-        </section>
+        </div>
+    </section>
 
-        <!-- Infinite Scrolling Tech Marquee Ticker -->
-        <section class="marquee-section">
-            <div class="marquee-header">
-                <span>TRUSTED AI & AUTOMATION STACK</span>
+    <!-- ===================== MARQUEE ===================== -->
+    <section class="marquee-section">
+        <div class="marquee-label">TRUSTED AI & AUTOMATION STACK</div>
+        <div class="marquee-line">
+            <div class="marquee-line__inner">
+                <span>Python</span><span>Retell AI</span><span>n8n</span><span>Make.com</span><span>Twilio</span><span>GoHighLevel</span><span>Gemini API</span><span>WhatsApp API</span><span>Ollama</span><span>VAPI</span><span>Google STT/TTS</span><span>Telegram API</span>
+                <!-- Duplicate for seamless loop -->
+                <span>Python</span><span>Retell AI</span><span>n8n</span><span>Make.com</span><span>Twilio</span><span>GoHighLevel</span><span>Gemini API</span><span>WhatsApp API</span><span>Ollama</span><span>VAPI</span><span>Google STT/TTS</span><span>Telegram API</span>
             </div>
-            <div class="marquee-track">
-                <div class="marquee-content">
-                    <div class="marquee-item"><span class="marquee-icon">🐍</span> PYTHON</div>
-                    <div class="marquee-item"><span class="marquee-icon">🎙️</span> RETELL AI</div>
-                    <div class="marquee-item"><span class="marquee-icon">⚙️</span> N8N</div>
-                    <div class="marquee-item"><span class="marquee-icon">⚡</span> MAKE.COM</div>
-                    <div class="marquee-item"><span class="marquee-icon">📞</span> TWILIO</div>
-                    <div class="marquee-item"><span class="marquee-icon">📅</span> GOHIGHLEVEL</div>
-                    <div class="marquee-item"><span class="marquee-icon">🤖</span> GEMINI API</div>
-                    <div class="marquee-item"><span class="marquee-icon">💬</span> WHATSAPP API</div>
-                    <div class="marquee-item"><span class="marquee-icon">🧠</span> OLLAMA</div>
-                    <!-- Duplicate for infinite seamless scroll -->
-                    <div class="marquee-item"><span class="marquee-icon">🐍</span> PYTHON</div>
-                    <div class="marquee-item"><span class="marquee-icon">🎙️</span> RETELL AI</div>
-                    <div class="marquee-item"><span class="marquee-icon">⚙️</span> N8N</div>
-                    <div class="marquee-item"><span class="marquee-icon">⚡</span> MAKE.COM</div>
-                    <div class="marquee-item"><span class="marquee-icon">📞</span> TWILIO</div>
-                    <div class="marquee-item"><span class="marquee-icon">📅</span> GOHIGHLEVEL</div>
-                    <div class="marquee-item"><span class="marquee-icon">🤖</span> GEMINI API</div>
-                    <div class="marquee-item"><span class="marquee-icon">💬</span> WHATSAPP API</div>
-                    <div class="marquee-item"><span class="marquee-icon">🧠</span> OLLAMA</div>
+        </div>
+    </section>
+
+    <!-- ===================== SERVICES (Sticky Scroll) ===================== -->
+    <section id="services" class="services-section">
+        <div class="section-label-row">
+            <span class="section-label">SERVICES</span>
+        </div>
+        <div class="section-heading-row">
+            <h2>Built to Solve.<br>Designed to Scale.</h2>
+            <p>End-to-end AI automation solutions engineered<br>for maximum operational efficiency and growth.</p>
+        </div>
+
+        <!-- Service 1 -->
+        <div class="service-sticky-item">
+            <div class="service-sticky-inner">
+                <div class="service-glow-orb"></div>
+                <div class="service-number-row">
+                    <span class="service-num">01</span>
+                    <div class="service-line"></div>
                 </div>
-            </div>
-        </section>
-
-        <!-- Services Section ("Built to Solve. Designed to Scale.") -->
-        <section id="services" class="services-section">
-            <div class="section-container">
-                <div class="section-header">
-                    <span class="section-subtitle">SERVICES</span>
-                    <h2 class="section-title">Built to Solve. Designed to Scale.</h2>
-                    <p class="section-desc">End-to-end AI automation solutions engineered for maximum operational efficiency.</p>
-                </div>
-
-                <div class="services-stack">
-                    <!-- Service 1: Workflow Automation -->
-                    <div class="service-card animate-on-scroll">
-                        <div class="service-number">01</div>
-                        <div class="service-info">
-                            <h3>Workflow Automation</h3>
-                            <p>Connect your business tools, eliminate manual data entry, and automate complex multi-app operations using n8n and Make.com integration engines.</p>
-                            <div class="service-tags">
-                                <span>n8n</span>
-                                <span>Make.com</span>
-                                <span>Google Sheets</span>
-                                <span>Webhooks</span>
-                            </div>
-                        </div>
-                        <div class="service-visual">
-                            <div class="workflow-visual-nodes">
-                                <div class="node-box n8n-box">n8n Engine</div>
-                                <div class="node-connector">➔</div>
-                                <div class="node-box crm-box">CRM Sync</div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Service 2: Voice AI Agents -->
-                    <div class="service-card animate-on-scroll">
-                        <div class="service-number">02</div>
-                        <div class="service-info">
-                            <h3>Voice AI Agents</h3>
-                            <p>Build 24/7 conversational voice agents that handle inbound and outbound phone calls, answer customer FAQs, screen leads, and book calendar appointments in real-time.</p>
-                            <div class="service-tags">
-                                <span>Retell AI</span>
-                                <span>Vapi.AI</span>
-                                <span>Twilio</span>
-                                <span>Google STT/TTS</span>
-                            </div>
-                        </div>
-                        <div class="service-visual">
-                            <!-- Circular Audio Visualizer Ring -->
-                            <div class="audio-ring-container">
-                                <div class="audio-waveform-ring">
-                                    <span class="bar-wave"></span>
-                                    <span class="bar-wave"></span>
-                                    <span class="bar-wave"></span>
-                                    <span class="bar-wave"></span>
-                                    <span class="bar-wave"></span>
-                                </div>
-                                <span class="audio-status">Voice Agent Active</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Service 3: Chatbot Development -->
-                    <div class="service-card animate-on-scroll">
-                        <div class="service-number">03</div>
-                        <div class="service-info">
-                            <h3>Chatbot Development</h3>
-                            <p>Deploy intelligent WhatsApp and Telegram bots that respond to inquiries instantly, log patient or customer data, and seamlessly escalate complex cases to human agents.</p>
-                            <div class="service-tags">
-                                <span>WhatsApp API</span>
-                                <span>Telegram Bot</span>
-                                <span>Python</span>
-                                <span>Gemini API</span>
-                            </div>
-                        </div>
-                        <div class="service-visual">
-                            <!-- Chat Bubble Mockup -->
-                            <div class="chat-mockup-card">
-                                <div class="chat-bubble chat-user">Hi! Can I book an appointment?</div>
-                                <div class="chat-bubble chat-bot">Of course! What date works best for you?</div>
-                                <div class="chat-input-row">
-                                    <span>Type message...</span>
-                                    <button class="chat-send">↑</button>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Service 4: Marketing & Content Automation -->
-                    <div class="service-card animate-on-scroll">
-                        <div class="service-number">04</div>
-                        <div class="service-info">
-                            <h3>Marketing & Content Automation</h3>
-                            <p>Automate your content distribution by building AI scripts that crawl tech trends, write technical LinkedIn posts, format code snippets, and schedule posts automatically.</p>
-                            <div class="service-tags">
-                                <span>LLMs</span>
-                                <span>Content Automation</span>
-                                <span>Make.com</span>
-                                <span>LinkedIn API</span>
-                            </div>
-                        </div>
-                        <div class="service-visual">
-                            <div class="card-visual-box">
-                                <span class="box-tag">Auto-Scheduler</span>
-                                <h4>AI LinkedIn Creator</h4>
-                                <p>Scheduled 5 Posts for Next Week</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Service 5: Custom AI Software & Python Systems -->
-                    <div class="service-card animate-on-scroll">
-                        <div class="service-number">05</div>
-                        <div class="service-info">
-                            <h3>Custom Python & AI Software</h3>
-                            <p>Write robust Python backends, integrate Gemini & Ollama APIs, construct autonomous inventory tracking agents, and deploy custom machine learning scripts.</p>
-                            <div class="service-tags">
-                                <span>Python</span>
-                                <span>Gemini API</span>
-                                <span>Ollama</span>
-                                <span>Custom Logic</span>
-                            </div>
-                        </div>
-                        <div class="service-visual">
-                            <div class="code-preview-box">
-                                <code>def run_ai_agent(input):<br>&nbsp;&nbsp;return llm.process(input)</code>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Benefits Section ("Real Benefits, Lasting Impact") -->
-        <section id="benefits" class="benefits-section">
-            <div class="section-container">
-                <div class="section-header">
-                    <span class="section-subtitle">BENEFITS</span>
-                    <h2 class="section-title">Real Benefits, Lasting Impact</h2>
-                    <p class="section-desc">Why businesses replace manual tasks with custom AI systems.</p>
-                </div>
-
-                <div class="benefits-grid">
-                    <div class="benefit-card animate-on-scroll">
-                        <div class="benefit-icon">⚡</div>
-                        <h3>Higher Efficiency</h3>
-                        <p>Eliminate manual data entry and repetitive admin tasks, allowing your team to focus on strategic growth.</p>
-                    </div>
-
-                    <div class="benefit-card animate-on-scroll">
-                        <div class="benefit-icon">💰</div>
-                        <h3>Cost Savings</h3>
-                        <p>Cut operational costs by delegating routine support and qualification to scalable 24/7 AI agents.</p>
-                    </div>
-
-                    <div class="benefit-card animate-on-scroll">
-                        <div class="benefit-icon">🌐</div>
-                        <h3>Always On, Always Ready</h3>
-                        <p>Never miss a lead. AI agents respond to calls, WhatsApp messages, and inquiries in under 10 seconds, anytime.</p>
-                    </div>
-
-                    <div class="benefit-card animate-on-scroll">
-                        <div class="benefit-icon">🧠</div>
-                        <h3>Smarter Decision-Making</h3>
-                        <p>Automatically summarize patient assessments, score candidate CVs, and log structured data directly into your CRM.</p>
-                    </div>
-
-                    <div class="benefit-card animate-on-scroll">
-                        <div class="benefit-icon">🤝</div>
-                        <h3>Better Customer Experience</h3>
-                        <p>Deliver human-like, instant conversational responses tailored to your business rules and customer history.</p>
-                    </div>
-
-                    <div class="benefit-card animate-on-scroll">
-                        <div class="benefit-icon">🚀</div>
-                        <h3>Scalable Growth</h3>
-                        <p>Handle 10x lead volume without increasing headcount or compromising response quality.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- 4-Step Process Section ("Our Process, Your Progress") -->
-        <section id="process" class="process-section">
-            <div class="section-container">
-                <div class="section-header">
-                    <span class="section-subtitle">PROCESS</span>
-                    <h2 class="section-title">Our Process, Your Progress</h2>
-                    <p class="section-desc">From discovery to delivery, here's how we build automation that actually works for your business.</p>
-                </div>
-
-                <div class="process-grid">
-                    <div class="process-card animate-on-scroll">
-                        <div class="process-step-number">01</div>
-                        <h3>Discovery & Analysis</h3>
-                        <p>Before building anything, we analyze your current operations, identify repetitive bottlenecks, and pinpoint exact automation goals.</p>
-                    </div>
-
-                    <div class="process-card animate-on-scroll">
-                        <div class="process-step-number">02</div>
-                        <h3>Strategy & Planning</h3>
-                        <p>We craft a tailored automation plan, designing LLM prompts, Voice AI call scripts, and specifying exact API webhook triggers.</p>
-                    </div>
-
-                    <div class="process-card animate-on-scroll">
-                        <div class="process-step-number">03</div>
-                        <h3>Build & Launch</h3>
-                        <p>We configure n8n, Twilio, Google Calendar, and Python services, seamlessly integrating new workflows with zero disruption.</p>
-                    </div>
-
-                    <div class="process-card animate-on-scroll">
-                        <div class="process-step-number">04</div>
-                        <h3>Ongoing Optimization</h3>
-                        <p>Once live, we monitor automated runs, refine prompts, and continuously tune the systems for high accuracy and long-term success.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Work & Portfolio Section ("Success Stories, Not Just Stats") -->
-        <section id="work" class="work-section">
-            <div class="section-container">
-                <div class="section-header">
-                    <span class="section-subtitle">OUR WORK</span>
-                    <h2 class="section-title">Success Stories, Not Just Stats</h2>
-                    <p class="section-desc">Explore recent AI agents, chatbots, and workflow automation solutions built for clients.</p>
-                </div>
-
-                <div class="work-grid">
-                    <!-- Project 1 -->
-                    <div class="work-card animate-on-scroll">
-                        <div class="work-badge">Calendar Automation</div>
-                        <h3>AI Chatbot & Calendar Automation Across 10 Calendars</h3>
-                        <p>Built an n8n + GoHighLevel chatbot that automates appointment booking across 10 client Google calendars without scheduling conflicts.</p>
-                        <div class="work-tags">
-                            <span>n8n</span>
-                            <span>GoHighLevel</span>
-                            <span>Google Calendar</span>
-                        </div>
-                    </div>
-
-                    <!-- Project 2 -->
-                    <div class="work-card animate-on-scroll">
-                        <div class="work-badge">HR & Hiring</div>
-                        <h3>Automated Candidate Hiring & CV Screening Funnel</h3>
-                        <p>Created an AI-powered n8n workflow to parse CVs, evaluate candidate credentials against criteria, and automate interview invitations.</p>
-                        <div class="work-tags">
-                            <span>n8n</span>
-                            <span>LLMs</span>
-                            <span>Prompt Engineering</span>
-                        </div>
-                    </div>
-
-                    <!-- Project 3 -->
-                    <div class="work-card animate-on-scroll">
-                        <div class="work-badge">Voice AI</div>
-                        <h3>Lead Qualification Voice AI Agent (Omnidim + Twilio)</h3>
-                        <p>Built a voice agent simulating Retell AI setups for screening incoming calls, capturing lead data, and triggering instant CRM syncs via Make.com.</p>
-                        <div class="work-tags">
-                            <span>Retell AI</span>
-                            <span>Twilio</span>
-                            <span>Make.com</span>
-                        </div>
-                    </div>
-
-                    <!-- Project 4 -->
-                    <div class="work-card animate-on-scroll">
-                        <div class="work-badge">WhatsApp Chatbot</div>
-                        <h3>WhatsApp Customer Support & Lead Capture Engine</h3>
-                        <p>Python-based WhatsApp bot handling auto-replies, lead management, Google Sheets logging, and instant escalation to human agents.</p>
-                        <div class="work-tags">
-                            <span>Python</span>
-                            <span>WhatsApp API</span>
-                            <span>Automation</span>
-                        </div>
-                    </div>
-
-                    <!-- Project 5 -->
-                    <div class="work-card animate-on-scroll">
-                        <div class="work-badge">Conversational AI</div>
-                        <h3>Conversational Telegram Voice Bot (Gemini API)</h3>
-                        <p>Voice-and-text Telegram chat assistant utilizing Gemini API for voice note transcription, AI summaries, and interactive chat.</p>
-                        <div class="work-tags">
-                            <span>Gemini API</span>
-                            <span>Telegram API</span>
-                            <span>Python</span>
-                        </div>
-                    </div>
-
-                    <!-- Project 6 -->
-                    <div class="work-card animate-on-scroll">
-                        <div class="work-badge">Content AI</div>
-                        <h3>Automatic AI LinkedIn Post Creator & Scheduler</h3>
-                        <p>Automated workflow that crawls tech news, uses LLMs to generate technical LinkedIn posts, formats code snippets, and publishes dynamically.</p>
-                        <div class="work-tags">
-                            <span>LLMs</span>
-                            <span>Make.com</span>
-                            <span>LinkedIn API</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Tech Stack & Experience Section -->
-        <section id="tech" class="tech-section">
-            <div class="section-container">
-                <div class="section-header">
-                    <span class="section-subtitle">TECH STACK</span>
-                    <h2 class="section-title">Core Engineering Stack</h2>
-                    <p class="section-desc">Proficient in modern AI models, voice telephony APIs, workflow engines, and backend frameworks.</p>
-                </div>
-
-                <div class="tech-grid">
-                    <div class="tech-card animate-on-scroll">
-                        <div class="tech-card-header">
-                            <span class="tech-icon">🎙️</span>
-                            <h3>Voice AI & Telephony</h3>
-                        </div>
-                        <ul class="tech-list">
-                            <li>Retell AI & Vapi.AI</li>
-                            <li>Twilio Integration & Webhooks</li>
-                            <li>Ollama & Local Speech Models</li>
-                            <li>Google STT & TTS Services</li>
+                <div class="service-content">
+                    <div class="service-text">
+                        <h3>Workflow Automation</h3>
+                        <p>Connect your business tools and eliminate manual data entry with intelligent n8n and Make.com integration pipelines. Automate multi-app operations, data syncing, and notification systems end to end.</p>
+                        <ul class="service-bullets">
+                            <li>Multi-app API orchestration</li>
+                            <li>Google Sheets & CRM auto-sync</li>
+                            <li>Webhook triggers & error handling</li>
+                            <li>Automated reporting & alerts</li>
                         </ul>
                     </div>
+                    <div class="service-visual workflow-visual">
+                        <div class="wf-node wf-trigger">Trigger<br><small>New Lead</small></div>
+                        <div class="wf-arrow">→</div>
+                        <div class="wf-node wf-action">n8n<br><small>Process</small></div>
+                        <div class="wf-arrow">→</div>
+                        <div class="wf-node wf-output">CRM<br><small>Updated</small></div>
+                    </div>
+                </div>
+            </div>
+        </div>
 
-                    <div class="tech-card animate-on-scroll">
-                        <div class="tech-card-header">
-                            <span class="tech-icon">⚙️</span>
-                            <h3>Workflow & Integrations</h3>
-                        </div>
-                        <ul class="tech-list">
-                            <li>n8n Automation Engine</li>
-                            <li>Make.com (Integromat)</li>
-                            <li>GoHighLevel (GHL) Chatbots</li>
-                            <li>Google Calendar & Sheets APIs</li>
+        <!-- Service 2 -->
+        <div class="service-sticky-item">
+            <div class="service-sticky-inner">
+                <div class="service-glow-orb"></div>
+                <div class="service-number-row">
+                    <span class="service-num">02</span>
+                    <div class="service-line"></div>
+                </div>
+                <div class="service-content">
+                    <div class="service-text">
+                        <h3>Voice AI Agents</h3>
+                        <p>Deploy 24/7 intelligent voice agents that handle inbound and outbound phone calls, screen leads, answer customer FAQs, and book calendar appointments in real-time using Retell AI and Twilio.</p>
+                        <ul class="service-bullets">
+                            <li>Inbound/outbound call handling</li>
+                            <li>Retell AI & Twilio integration</li>
+                            <li>Google Calendar booking logic</li>
+                            <li>Custom LLM call scripts & prompts</li>
                         </ul>
                     </div>
-
-                    <div class="tech-card animate-on-scroll">
-                        <div class="tech-card-header">
-                            <span class="tech-icon">💻</span>
-                            <h3>Programming & AI Models</h3>
+                    <div class="service-visual voice-visual">
+                        <div class="voice-ring">
+                            <div class="voice-ring-inner">
+                                <div class="voice-bars">
+                                    <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                                </div>
+                            </div>
                         </div>
-                        <ul class="tech-list">
-                            <li>Python Backend Development</li>
-                            <li>Gemini API & Prompt Engineering</li>
-                            <li>Flutter Mobile Framework</li>
-                            <li>Git & Vercel Deployment</li>
+                        <p class="voice-label">Voice Agent Active</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="service-sticky-item">
+            <div class="service-sticky-inner">
+                <div class="service-glow-orb"></div>
+                <div class="service-number-row">
+                    <span class="service-num">03</span>
+                    <div class="service-line"></div>
+                </div>
+                <div class="service-content">
+                    <div class="service-text">
+                        <h3>Chatbot Development</h3>
+                        <p>Deploy AI-powered WhatsApp and Telegram chatbots that respond instantly, capture lead data, log interactions to Google Sheets, and seamlessly transfer complex cases to human support agents.</p>
+                        <ul class="service-bullets">
+                            <li>WhatsApp & Telegram integration</li>
+                            <li>Lead qualification & data capture</li>
+                            <li>Google Sheets auto-logging</li>
+                            <li>Human escalation routing</li>
                         </ul>
                     </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- FAQ Section ("Got Questions? We've Got You.") -->
-        <section id="faq" class="faq-section">
-            <div class="section-container">
-                <div class="section-header">
-                    <span class="section-subtitle">FAQ</span>
-                    <h2 class="section-title">Got Questions? We've Got You.</h2>
-                    <p class="section-desc">Here are answers to the most common questions about building and deploying custom AI systems.</p>
-                </div>
-
-                <div class="faq-accordion">
-                    <div class="faq-item">
-                        <button class="faq-question">
-                            <span>How quickly can an AI Voice Agent or Chatbot be deployed?</span>
-                            <span class="faq-icon">+</span>
-                        </button>
-                        <div class="faq-answer">
-                            <p>Initial prototypes and custom workflows are typically built and tested within 3 to 7 days, depending on system complexity and API integration requirements.</p>
-                        </div>
-                    </div>
-
-                    <div class="faq-item">
-                        <button class="faq-question">
-                            <span>Can your AI workflows integrate with our existing CRM & Google Calendar?</span>
-                            <span class="faq-icon">+</span>
-                        </button>
-                        <div class="faq-answer">
-                            <p>Yes! We seamlessly connect AI Voice Agents and WhatsApp bots to GoHighLevel, Google Calendar, Google Sheets, Slack, and custom CRMs via n8n and webhooks.</p>
-                        </div>
-                    </div>
-
-                    <div class="faq-item">
-                        <button class="faq-question">
-                            <span>Do I need coding knowledge to maintain the automated workflows?</span>
-                            <span class="faq-icon">+</span>
-                        </button>
-                        <div class="faq-answer">
-                            <p>No. We build user-friendly dashboard nodes on n8n and Make.com that allow you and your team to monitor activity and update simple parameters easily.</p>
-                        </div>
-                    </div>
-
-                    <div class="faq-item">
-                        <button class="faq-question">
-                            <span>How do AI Voice Agents handle complex caller questions?</span>
-                            <span class="faq-icon">+</span>
-                        </button>
-                        <div class="faq-answer">
-                            <p>We write tailored system prompts and knowledge bases. If a caller asks something out of scope, the agent can gracefully offer to transfer the call or book a follow-up consultation.</p>
-                        </div>
-                    </div>
-
-                    <div class="faq-item">
-                        <button class="faq-question">
-                            <span>How do we get started on an AI automation project?</span>
-                            <span class="faq-icon">+</span>
-                        </button>
-                        <div class="faq-answer">
-                            <p>Simply click the "Book A Call" button or submit your project details through the contact form below to schedule a 15-minute discovery session.</p>
+                    <div class="service-visual chat-visual">
+                        <div class="chat-mock">
+                            <div class="chat-msg bot">Hi! How can I help you today?</div>
+                            <div class="chat-msg user">Can I book an appointment?</div>
+                            <div class="chat-msg bot">Of course! What date works best for you?</div>
+                            <div class="chat-input">
+                                <span>Type a message...</span>
+                                <button>↑</button>
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
-        </section>
+        </div>
 
-        <!-- High-Converting Booking Footer CTA Section -->
-        <section id="contact" class="booking-footer-section">
-            <div class="section-container">
-                <div class="booking-card">
-                    <div class="booking-content">
-                        <span class="booking-tag">GET STARTED TODAY</span>
-                        <h2 class="booking-title">The Future of Business is AI-Powered. Are You Ready?</h2>
-                        <p class="booking-subtitle">Let's discuss how custom AI Voice Agents, WhatsApp Chatbots, and n8n workflows can automate your operations and scale your revenue.</p>
-                        
-                        <div class="contact-methods">
-                            <div class="contact-method-item">
-                                <span class="method-icon">📧</span>
-                                <div>
-                                    <span class="method-label">Email Me</span>
-                                    <a href="mailto:abdullahkhan678678@gmail.com" class="method-link">abdullahkhan678678@gmail.com</a>
-                                </div>
-                            </div>
-                            <div class="contact-method-item">
-                                <span class="method-icon">📞</span>
-                                <div>
-                                    <span class="method-label">Call / WhatsApp</span>
-                                    <a href="tel:+923027435603" class="method-link">+92 302 7435603</a>
-                                </div>
-                            </div>
-                            <div class="contact-method-item">
-                                <span class="method-icon">📍</span>
-                                <div>
-                                    <span class="method-label">Location</span>
-                                    <span class="method-link">Multan, Pakistan</span>
-                                </div>
-                            </div>
-                        </div>
+        <!-- Service 4 -->
+        <div class="service-sticky-item">
+            <div class="service-sticky-inner">
+                <div class="service-glow-orb"></div>
+                <div class="service-number-row">
+                    <span class="service-num">04</span>
+                    <div class="service-line"></div>
+                </div>
+                <div class="service-content">
+                    <div class="service-text">
+                        <h3>AI Software Development</h3>
+                        <p>Build robust custom Python backends, Gemini API integrations, automated stock alert systems, AI content generators, and intelligent data processing pipelines tailored exactly to your business logic.</p>
+                        <ul class="service-bullets">
+                            <li>Custom Python scripting</li>
+                            <li>Gemini & Ollama API integration</li>
+                            <li>AI-powered content generators</li>
+                            <li>Real-time data processing pipelines</li>
+                        </ul>
                     </div>
-
-                    <div class="booking-form-box">
-                        <form id="contactForm" action="https://formspree.io/f/placeholder_id" method="POST">
-                            <div class="form-group">
-                                <label for="formName" class="form-label">FULL NAME</label>
-                                <input type="text" id="formName" name="name" class="form-input" placeholder="Your Name" required>
-                            </div>
-                            
-                            <div class="form-group">
-                                <label for="formEmail" class="form-label">EMAIL ADDRESS</label>
-                                <input type="email" id="formEmail" name="_replyto" class="form-input" placeholder="name@domain.com" required>
-                            </div>
-
-                            <div class="form-group">
-                                <label for="formService" class="form-label">SERVICE NEEDED</label>
-                                <select id="formService" name="service" class="form-input form-select" required>
-                                    <option value="Voice AI Agent">Voice AI Agent & Telephony</option>
-                                    <option value="WhatsApp Chatbot">WhatsApp / Telegram Bot</option>
-                                    <option value="n8n Automation">n8n & Workflow Automation</option>
-                                    <option value="Python Development">Custom Python / AI Software</option>
-                                </select>
-                            </div>
-
-                            <div class="form-group">
-                                <label for="formMessage" class="form-label">PROJECT DETAILS</label>
-                                <textarea id="formMessage" name="message" class="form-input form-textarea" placeholder="Describe your workflow goals or current manual bottlenecks..." required></textarea>
-                            </div>
-
-                            <button type="submit" class="btn btn-primary btn-block glow-button">
-                                SEND INQUIRY
-                                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                    <line x1="22" y1="2" x2="11" y2="13"></line>
-                                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
-                                </svg>
-                            </button>
-
-                            <div class="form-status" id="formStatus"></div>
-                        </form>
+                    <div class="service-visual code-visual">
+                        <pre><code><span class="code-kw">def</span> <span class="code-fn">run_ai_agent</span>(prompt):
+    response = gemini.<span class="code-fn">generate</span>(
+        model=<span class="code-str">"gemini-2.0-flash"</span>,
+        content=prompt
+    )
+    <span class="code-kw">return</span> response.text</code></pre>
                     </div>
                 </div>
             </div>
-        </section>
-    </main>
+        </div>
+    </section>
 
-    <!-- Main Footer -->
-    <footer class="main-footer">
-        <div class="footer-container">
+    <!-- ===================== BENEFITS ===================== -->
+    <section id="benefits" class="benefits-section">
+        <div class="section-label-row"><span class="section-label">BENEFITS</span></div>
+        <div class="section-heading-row">
+            <h2>Real Benefits, Lasting Impact.</h2>
+            <p>See how our solutions make your business run smoother, faster, and smarter.</p>
+        </div>
+        <div class="benefits-grid">
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 4v4l3 3"/><path stroke-linecap="round" d="M5.6 5.6l.9.9M18.4 5.6l-.9.9M5.6 18.4l.9-.9M18.4 18.4l-.9-.9"/></svg>
+                </div>
+                <h4>Higher Efficiency</h4>
+                <p>We use AI to streamline workflows and eliminate bottlenecks, making your business run faster and smoother.</p>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                </div>
+                <h4>Cost Savings</h4>
+                <p>By automating repetitive tasks, we help you cut unnecessary costs and allocate resources where they matter most.</p>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                </div>
+                <h4>Always On, Always Ready</h4>
+                <p>Your business never sleeps, and neither do our AI. We ensure instant responses and continuous support around the clock.</p>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+                </div>
+                <h4>Smarter Decision-Making</h4>
+                <p>Our AI-powered insights give you a clear picture of your data, helping you make informed, strategic decisions.</p>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                </div>
+                <h4>Better Customer Experience</h4>
+                <p>We personalize customer interactions with AI, delivering fast, friendly, and accurate responses every time.</p>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 19h20L12 2zm0 5v6m0 3v1"/></svg>
+                </div>
+                <h4>Scalable Growth</h4>
+                <p>As your business grows, our AI solutions adapt, handling more tasks, more customers, and more complexity easily.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== PROCESS ===================== -->
+    <section id="process" class="process-section">
+        <div class="section-label-row"><span class="section-label">PROCESS</span></div>
+        <div class="section-heading-row">
+            <h2>Our Process, Your Progress.</h2>
+            <p>From discovery to delivery, here's how we build automation that actually works for your business.</p>
+        </div>
+        <div class="process-grid">
+            <div class="process-card">
+                <div class="process-num">01</div>
+                <h4>Discovery & Analysis</h4>
+                <p>Before we build anything, we take the time to understand your team, your workflows, and your goals, to know exactly what to automate and why.</p>
+            </div>
+            <div class="process-card">
+                <div class="process-num">02</div>
+                <h4>Strategy & Planning</h4>
+                <p>We craft a tailored automation plan, outlining what tools to use, how they connect, and the outcomes you can expect, all with your goals in mind.</p>
+            </div>
+            <div class="process-card">
+                <div class="process-num">03</div>
+                <h4>Build & Launch</h4>
+                <p>We set everything up and seamlessly integrate new workflows into your existing systems, with minimal disruption and maximum efficiency.</p>
+            </div>
+            <div class="process-card">
+                <div class="process-num">04</div>
+                <h4>Ongoing Optimization</h4>
+                <p>Once live, we stay in the loop. We monitor, maintain, and continuously improve your automation systems for long-term success.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== WORK ===================== -->
+    <section id="work" class="work-section">
+        <div class="section-label-row"><span class="section-label">OUR WORK</span></div>
+        <div class="section-heading-row">
+            <h2>Success Stories, Not Just Stats.</h2>
+            <p>See how automation has helped businesses save time, cut costs, and sleep better at night.</p>
+        </div>
+        <div class="work-grid">
+            <a href="#" class="work-card">
+                <div class="work-card-img" style="background: linear-gradient(135deg, #0a2a2a 0%, #0d1a2e 100%);">
+                    <div class="work-card-visual n8n-visual">
+                        <div class="wv-node">n8n</div>
+                        <div class="wv-line"></div>
+                        <div class="wv-node">GHL</div>
+                        <div class="wv-line"></div>
+                        <div class="wv-node">Cal</div>
+                    </div>
+                </div>
+                <div class="work-card-tag">Calendar Automation</div>
+                <div class="work-card-body">
+                    <h3>Building an AI Chatbot & Calendar Automation Across 10 Google Calendars</h3>
+                    <p>Automated appointment booking via GoHighLevel and n8n, eliminating manual scheduling conflicts.</p>
+                </div>
+            </a>
+            <a href="#" class="work-card">
+                <div class="work-card-img" style="background: linear-gradient(135deg, #1a0a2a 0%, #2a0d1a 100%);">
+                    <div class="work-card-visual voice-visual-sm">
+                        <div class="mini-ring">
+                            <span></span><span></span><span></span><span></span><span></span>
+                        </div>
+                    </div>
+                </div>
+                <div class="work-card-tag">Voice AI</div>
+                <div class="work-card-body">
+                    <h3>Lead Qualification Voice Agent Using Retell AI and Twilio Integration</h3>
+                    <p>Real-time inbound call screening with automatic CRM updates and appointment booking.</p>
+                </div>
+            </a>
+            <a href="#" class="work-card">
+                <div class="work-card-img" style="background: linear-gradient(135deg, #0a1a0a 0%, #0d2a1a 100%);">
+                    <div class="work-card-visual chat-visual-sm">
+                        <div class="mini-chat">
+                            <div class="mc-msg bot">Hi, how can I help?</div>
+                            <div class="mc-msg user">Book appointment</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="work-card-tag">WhatsApp Chatbot</div>
+                <div class="work-card-body">
+                    <h3>WhatsApp Customer Support & Lead Capture Engine for Service Business</h3>
+                    <p>Python-based bot handling instant auto-replies, data logging, and escalation to humans.</p>
+                </div>
+            </a>
+            <a href="#" class="work-card">
+                <div class="work-card-img" style="background: linear-gradient(135deg, #1a1a0a 0%, #2a1a0d 100%);">
+                    <div class="work-card-visual hr-visual">
+                        <div class="hr-doc">📄 CV</div>
+                        <div class="hr-arrow">→</div>
+                        <div class="hr-ai">AI<br>Score</div>
+                        <div class="hr-arrow">→</div>
+                        <div class="hr-doc">✅ Hire</div>
+                    </div>
+                </div>
+                <div class="work-card-tag">HR Automation</div>
+                <div class="work-card-body">
+                    <h3>Automated AI Candidate CV Screening & Hiring Funnel with n8n</h3>
+                    <p>LLM-powered workflow that scores resumes and automates interview invitations.</p>
+                </div>
+            </a>
+            <a href="#" class="work-card">
+                <div class="work-card-img" style="background: linear-gradient(135deg, #0a0a2a 0%, #0d0d3a 100%);">
+                    <div class="work-card-visual tg-visual">
+                        <span class="tg-icon">✈</span>
+                        <p>Gemini<br>Voice Bot</p>
+                    </div>
+                </div>
+                <div class="work-card-tag">Conversational AI</div>
+                <div class="work-card-body">
+                    <h3>Conversational Telegram Voice Assistant Powered by Gemini API</h3>
+                    <p>Transcribes voice notes, generates AI summaries, and responds in natural language.</p>
+                </div>
+            </a>
+            <a href="#" class="work-card">
+                <div class="work-card-img" style="background: linear-gradient(135deg, #2a0a0a 0%, #1a0d0d 100%);">
+                    <div class="work-card-visual li-visual">
+                        <span class="li-icon">in</span>
+                        <p>AI Post<br>Creator</p>
+                    </div>
+                </div>
+                <div class="work-card-tag">Content AI</div>
+                <div class="work-card-body">
+                    <h3>AI LinkedIn Post Creator & Auto-Scheduler Using Make.com</h3>
+                    <p>Scrapes tech trends, generates posts with LLMs, and auto-schedules publishing.</p>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- ===================== TESTIMONIALS ===================== -->
+    <section id="testimonials" class="testimonials-section">
+        <!-- Marquee ticker above testimonials -->
+        <div class="marquee-line marquee-cta-line">
+            <div class="marquee-line__inner marquee-cta-inner">
+                <span>WARM ME UP, SCOTTY!</span><span>·</span>
+                <span>POWER ME UP, SCOTTY!</span><span>·</span>
+                <span>BEAM ME UP, SCOTTY!</span><span>·</span>
+                <span>WARM ME UP, SCOTTY!</span><span>·</span>
+                <span>POWER ME UP, SCOTTY!</span><span>·</span>
+                <span>BEAM ME UP, SCOTTY!</span><span>·</span>
+            </div>
+        </div>
+        <div class="section-label-row"><span class="section-label">WHAT CLIENTS SAY</span></div>
+        <div class="section-heading-row">
+            <h2>Don't Take Our Word for It.</h2>
+            <p>Real feedback from businesses that have transformed their operations.</p>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <img src="https://i.pravatar.cc/80?img=11" alt="Client" class="testimonial-photo">
+                <h4>Ahmed Raza</h4>
+                <p class="testimonial-role">Founder, AutoLead Pro</p>
+                <p class="testimonial-quote">"Abdullah's automation saved us over 20 hours per week on appointment scheduling. It's like having an extra team member that never sleeps."</p>
+            </div>
+            <div class="testimonial-card">
+                <img src="https://i.pravatar.cc/80?img=23" alt="Client" class="testimonial-photo">
+                <h4>Sara Malik</h4>
+                <p class="testimonial-role">Operations Lead, HireFlow</p>
+                <p class="testimonial-quote">"Our onboarding and CV screening flows are now 90% automated. Abdullah delivered exactly on his promise and made our hiring journey smoother than ever."</p>
+            </div>
+            <div class="testimonial-card">
+                <img src="https://i.pravatar.cc/80?img=47" alt="Client" class="testimonial-photo">
+                <h4>Usman Khan</h4>
+                <p class="testimonial-role">CEO, ChatCommerce PK</p>
+                <p class="testimonial-quote">"The WhatsApp bot replaced five manual tasks we were doing. Everything's in one place, and the automation just runs. It's clean, efficient, and shockingly effective."</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FAQ ===================== -->
+    <section id="faq" class="faq-section">
+        <div class="section-label-row"><span class="section-label">FAQ</span></div>
+        <div class="section-heading-row">
+            <h2>Got Questions? We've Got You.</h2>
+            <p>We've heard every question. Here are the ones that come up most, and what we really think.</p>
+        </div>
+        <div class="faq-list">
+            <div class="faq-item">
+                <button class="faq-q">
+                    <span>Do I need to be tech-savvy to work with you?</span>
+                    <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+                </button>
+                <div class="faq-a">Not at all. We handle the technical heavy-lifting so you can focus on growing your business. We'll guide you through everything, step by step.</div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-q">
+                    <span>How long does it take to implement a solution?</span>
+                    <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+                </button>
+                <div class="faq-a">Most automations are built and tested within 3–7 business days, depending on complexity. Voice AI agents and multi-system integrations may take up to 2 weeks.</div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-q">
+                    <span>Can you integrate with tools we already use?</span>
+                    <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+                </button>
+                <div class="faq-a">Absolutely. We work with GoHighLevel, Google Workspace, HubSpot, Slack, Notion, and hundreds of other tools via n8n, Make.com, and custom webhooks.</div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-q">
+                    <span>Is your AI customizable for our industry?</span>
+                    <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+                </button>
+                <div class="faq-a">Yes. Every solution is built specifically for your business — with custom prompts, call scripts, workflows, and data structures tailored to your industry's unique needs.</div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-q">
+                    <span>What if we need ongoing support?</span>
+                    <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+                </button>
+                <div class="faq-a">We offer ongoing monitoring, prompt optimization, and system maintenance. Once deployed, we stay in the loop and continuously improve your automation for long-term performance.</div>
+            </div>
+        </div>
+
+        <!-- Footer CTA card (inside FAQ section, like the original) -->
+        <div class="footer-cta-card">
+            <div class="footer-cta-glow"></div>
+            <h2>The Future of Business is AI-Powered.<br><span class="footer-cta-highlight">Are You Ready?</span></h2>
+            <p>Let's talk about how we can automate, optimize, and grow your business.</p>
+            <a href="#contact" class="btn-primary">I'M IN. LET'S TALK!</a>
+        </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section id="contact" class="contact-section">
+        <div class="section-label-row"><span class="section-label">CONTACT</span></div>
+        <div class="section-heading-row">
+            <h2>Let's Build Something Together.</h2>
+            <p>Tell me about your project and I'll get back to you within 24 hours.</p>
+        </div>
+        <div class="contact-grid">
+            <div class="contact-info">
+                <div class="contact-item">
+                    <span class="contact-icon">📧</span>
+                    <div>
+                        <span class="contact-label">Email</span>
+                        <a href="mailto:abdullahkhan678678@gmail.com">abdullahkhan678678@gmail.com</a>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">💬</span>
+                    <div>
+                        <span class="contact-label">WhatsApp</span>
+                        <a href="tel:+923027435603">+92 302 7435603</a>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">📍</span>
+                    <div>
+                        <span class="contact-label">Location</span>
+                        <span>Multan, Pakistan</span>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">🐙</span>
+                    <div>
+                        <span class="contact-label">GitHub</span>
+                        <a href="https://github.com/engrabdullah12" target="_blank">github.com/engrabdullah12</a>
+                    </div>
+                </div>
+            </div>
+            <form class="contact-form" id="contactForm">
+                <div class="form-row">
+                    <div class="form-field">
+                        <label>Name</label>
+                        <input type="text" name="name" placeholder="Your full name" required>
+                    </div>
+                    <div class="form-field">
+                        <label>Email</label>
+                        <input type="email" name="email" placeholder="your@email.com" required>
+                    </div>
+                </div>
+                <div class="form-field">
+                    <label>Service Needed</label>
+                    <select name="service">
+                        <option>Voice AI Agent & Telephony</option>
+                        <option>WhatsApp / Telegram Chatbot</option>
+                        <option>n8n Workflow Automation</option>
+                        <option>Custom Python / AI Software</option>
+                    </select>
+                </div>
+                <div class="form-field">
+                    <label>Message</label>
+                    <textarea name="message" rows="4" placeholder="Describe your automation goals..." required></textarea>
+                </div>
+                <button type="submit" class="btn-primary btn-full">SEND MESSAGE</button>
+                <div class="form-status" id="formStatus"></div>
+            </form>
+        </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="site-footer">
+        <div class="footer-inner">
             <div class="footer-brand">
-                <a href="#" class="logo">
-                    <span class="logo-accent">&lt;</span>M.Abdullah<span class="logo-accent"> /&gt;</span>
-                </a>
-                <p>AI Automation Engineer & Python Developer</p>
+                <svg class="logo-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                    <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                    <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                </svg>
+                <span>MUHAMMAD ABDULLAH</span>
             </div>
-            <p class="copyright">&copy; 2026 Muhammad Abdullah. All rights reserved.</p>
-            <div class="footer-socials">
-                <a href="https://github.com/engrabdullah12" target="_blank" class="footer-social-link">GitHub</a>
-                <a href="https://linkedin.com" target="_blank" class="footer-social-link">LinkedIn</a>
-                <a href="mailto:abdullahkhan678678@gmail.com" class="footer-social-link">Email</a>
+            <p class="footer-copy">© 2026 Muhammad Abdullah. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="https://github.com/engrabdullah12" target="_blank">GitHub</a>
+                <a href="mailto:abdullahkhan678678@gmail.com">Email</a>
             </div>
         </div>
     </footer>
 
-    <!-- Back to Top Floating Button -->
-    <button class="back-to-top" id="backToTopBtn" aria-label="Scroll to top">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <polyline points="18 15 12 9 6 15"></polyline>
-        </svg>
-    </button>
-
-    <!-- Custom JS Script -->
     <script src="script.js"></script>
 </body>
 </html>
