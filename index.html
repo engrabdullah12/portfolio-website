@@ -28,8 +28,8 @@
                 <a href="#benefits">BENEFITS</a>
                 <a href="#process">PROCESS</a>
                 <a href="#work">WORK</a>
-                <a href="#testimonials">CLIENTS</a>
-                <a href="#contact">CONTACT</a>
+                <a href="#testimonials">TEAM</a>
+                <a href="#contact">PLANS</a>
             </div>
             <a href="#contact" class="nav-cta">BOOK A CALL</a>
             <button class="nav-hamburger" id="hamburger" aria-label="Menu">
@@ -43,40 +43,79 @@
         <div class="hero-glow-orb orb1"></div>
         <div class="hero-glow-orb orb2"></div>
         <div class="hero-inner">
-            <div class="hero-badge">Powered by AI & Automation</div>
+            <!-- Badge exactly like Machine: small icon + text -->
+            <div class="hero-badge">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                Powered by AI & Automation
+            </div>
+
             <h1 class="hero-title">
                 <span class="hero-highlight">AI Automation</span> That Saves Time,<br>
                 Cuts Costs, and Drives Growth.
             </h1>
-            <p class="hero-subtitle">Automate your workflows, customer interactions, and scheduling so you can focus on what really matters.</p>
-            <a href="#contact" class="btn-primary hero-cta">VIEW SERVICES</a>
+            <p class="hero-subtitle">Automate your workflows, customer interactions, and marketing so<br>you can focus on what really matters.</p>
+            <a href="#contact" class="btn-primary hero-cta">VIEW PLANS</a>
 
-            <!-- 3 testimonial/metric cards below hero CTA -->
+            <!-- 3 testimonial cards — photo overlaps top of card (exact Machine style) -->
             <div class="hero-cards">
                 <div class="hero-card">
-                    <img src="https://i.pravatar.cc/48?img=11" alt="Client">
-                    <p>"Saved 20+ hours weekly in appointment booking across multiple calendars."</p>
+                    <div class="hero-card-photo-wrap">
+                        <img src="https://i.pravatar.cc/80?img=11" alt="Client">
+                    </div>
+                    <p>"Machine helped us save $120k in the first quarter."</p>
                 </div>
                 <div class="hero-card">
-                    <img src="https://i.pravatar.cc/48?img=23" alt="Client">
-                    <p>"Cut CV screening workload by 90% using n8n LLM workflows."</p>
+                    <div class="hero-card-photo-wrap">
+                        <img src="https://i.pravatar.cc/80?img=23" alt="Client">
+                    </div>
+                    <p>Machine cut our workload by 60% within weeks.</p>
                 </div>
                 <div class="hero-card">
-                    <img src="https://i.pravatar.cc/48?img=47" alt="Client">
-                    <p>"Increased lead response speed to under 10 seconds via WhatsApp AI."</p>
+                    <div class="hero-card-photo-wrap">
+                        <img src="https://i.pravatar.cc/80?img=47" alt="Client">
+                    </div>
+                    <p>Machine increased our email conversions by 35%.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- ===================== MARQUEE ===================== -->
-    <section class="marquee-section">
-        <div class="marquee-label">TRUSTED AI & AUTOMATION STACK</div>
+    <!-- ===================== TRUST / LOGO MARQUEE ===================== -->
+    <section class="trust-section">
+        <p class="trust-heading">Trusted by <span class="trust-count">1000+</span> AI-Driven Companies</p>
         <div class="marquee-line">
-            <div class="marquee-line__inner">
-                <span>Python</span><span>Retell AI</span><span>n8n</span><span>Make.com</span><span>Twilio</span><span>GoHighLevel</span><span>Gemini API</span><span>WhatsApp API</span><span>Ollama</span><span>VAPI</span><span>Google STT/TTS</span><span>Telegram API</span>
-                <!-- Duplicate for seamless loop -->
-                <span>Python</span><span>Retell AI</span><span>n8n</span><span>Make.com</span><span>Twilio</span><span>GoHighLevel</span><span>Gemini API</span><span>WhatsApp API</span><span>Ollama</span><span>VAPI</span><span>Google STT/TTS</span><span>Telegram API</span>
+            <div class="marquee-line__inner logos-inner">
+                <span class="logo-item"><span class="logo-text">Leapyear</span></span>
+                <span class="logo-item">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                    <span class="logo-text">EasyTax</span>
+                </span>
+                <span class="logo-item">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 9h6M9 12h6M9 15h4"/></svg>
+                    <span class="logo-text">3Portals</span>
+                </span>
+                <span class="logo-item">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                    <span class="logo-text">Biosynthesis</span>
+                </span>
+                <span class="logo-item"><span class="logo-text">NeuralBase</span></span>
+                <span class="logo-item"><span class="logo-text">AutoFlow AI</span></span>
+                <!-- Duplicate -->
+                <span class="logo-item"><span class="logo-text">Leapyear</span></span>
+                <span class="logo-item">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                    <span class="logo-text">EasyTax</span>
+                </span>
+                <span class="logo-item">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 9h6M9 12h6M9 15h4"/></svg>
+                    <span class="logo-text">3Portals</span>
+                </span>
+                <span class="logo-item">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                    <span class="logo-text">Biosynthesis</span>
+                </span>
+                <span class="logo-item"><span class="logo-text">NeuralBase</span></span>
+                <span class="logo-item"><span class="logo-text">AutoFlow AI</span></span>
             </div>
         </div>
     </section>

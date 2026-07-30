@@ -115,29 +115,27 @@ ul { list-style: none; }
 .btn-full { width: 100%; justify-content: center; }
 
 /* =========================================================
-   NAVBAR — floating pill, exactly like Machine
+   NAVBAR — full-width transparent, exactly like Machine screenshots
    ========================================================= */
 .navbar-wrapper {
     position: fixed;
-    top: 15px;
-    left: 50%;
-    transform: translateX(-50%);
+    top: 0;
+    left: 0;
+    width: 100%;
     z-index: 1000;
-    width: calc(100% - 40px);
-    max-width: 1200px;
 }
 
 .navbar {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background: var(--nav-bg);
+    background: rgba(5, 5, 5, 0.85);
     backdrop-filter: blur(20px);
     -webkit-backdrop-filter: blur(20px);
-    border: 1px solid var(--card-border);
-    border-radius: 100px;
-    padding: 12px 20px;
+    border-bottom: 1px solid var(--card-border);
+    padding: 16px 40px;
     gap: 20px;
+    max-width: 100%;
 }
 
 .nav-logo {
@@ -156,7 +154,10 @@ ul { list-style: none; }
 .nav-links {
     display: flex;
     align-items: center;
-    gap: 24px;
+    gap: 32px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
 }
 .nav-links a {
     font-family: var(--font-h);
@@ -175,10 +176,10 @@ ul { list-style: none; }
     font-weight: 700;
     letter-spacing: 0.08em;
     color: var(--text-white);
-    background: var(--bg);
-    border: 1px solid rgba(255,255,255,0.2);
-    padding: 8px 20px;
-    border-radius: 100px;
+    background: transparent;
+    border: 1px solid rgba(255,255,255,0.35);
+    padding: 10px 22px;
+    border-radius: 8px;
     white-space: nowrap;
     transition: all 0.3s var(--ease);
 }
@@ -194,6 +195,9 @@ ul { list-style: none; }
     gap: 5px;
     width: 24px;
     cursor: pointer;
+    background: none;
+    border: none;
+    padding: 0;
 }
 .nav-hamburger span {
     display: block;
@@ -214,7 +218,7 @@ ul { list-style: none; }
     align-items: center;
     justify-content: center;
     overflow: hidden;
-    padding: 140px 24px 80px;
+    padding: 120px 24px 120px;
 }
 
 .hero-glow-orb {
@@ -252,17 +256,22 @@ ul { list-style: none; }
     z-index: 1;
 }
 
+/* Hero badge */
 .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
     font-family: var(--font-b);
-    font-size: 0.8rem;
+    font-size: 0.82rem;
     font-weight: 500;
     color: var(--text-muted);
-    background: var(--card-bg);
+    background: rgba(14,14,16,0.9);
     border: 1px solid var(--card-border);
-    padding: 6px 18px;
+    padding: 7px 18px;
     border-radius: 100px;
-    margin-bottom: 32px;
+    margin-bottom: 36px;
 }
+.hero-badge svg { opacity: 0.7; }
 
 .hero-title {
     font-family: var(--font-h);
@@ -272,97 +281,115 @@ ul { list-style: none; }
     letter-spacing: -0.03em;
     color: var(--text-white);
     margin-bottom: 24px;
+    text-align: center;
 }
-.hero-highlight {
-    color: var(--cyan);
-}
+.hero-highlight { color: var(--cyan); }
 
 .hero-subtitle {
     font-family: var(--font-b);
-    font-size: 1.2rem;
+    font-size: 1.1rem;
     color: var(--text-muted);
-    max-width: 550px;
+    max-width: 520px;
     line-height: 1.5;
-    margin-bottom: 36px;
+    margin-bottom: 40px;
+    text-align: center;
 }
 
-.hero-cta { margin-bottom: 60px; }
+.hero-cta { margin-bottom: 80px; }
 
-/* 3 hero testimonial cards */
+/* 3 hero testimonial cards — photo overlaps top (exact Machine) */
 .hero-cards {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 15px;
     width: 100%;
+    max-width: 900px;
 }
 .hero-card {
     background: var(--card-bg);
     border: 1px solid var(--card-border);
-    border-radius: 20px;
-    padding: 24px 20px;
+    border-radius: 16px;
+    padding: 20px 20px 24px;
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 12px;
+    gap: 14px;
     text-align: center;
-    transition: all 0.3s var(--ease);
     position: relative;
-    overflow: hidden;
-}
-.hero-card::before {
-    content: '';
-    position: absolute;
-    top: 0; left: 10%; right: 10%;
-    height: 1px;
-    background: linear-gradient(90deg, transparent, var(--cyan-40), transparent);
+    padding-top: 50px; /* room for overlapping photo */
+    transition: all 0.3s var(--ease);
+    /* Subtle teal glow on card */
+    background: linear-gradient(145deg, #0e1a1a 0%, #0c1010 100%);
 }
 .hero-card:hover {
-    border-color: var(--card-border-hover);
+    border-color: rgba(0,255,255,0.2);
     transform: translateY(-4px);
 }
-.hero-card img {
-    width: 48px; height: 48px;
+/* Photo overlaps the top edge */
+.hero-card-photo-wrap {
+    position: absolute;
+    top: -36px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 72px;
+    height: 72px;
     border-radius: 50%;
-    border: 2px solid var(--cyan-25);
+    border: 3px solid #0e1a1a;
+    overflow: hidden;
+    box-shadow: 0 0 0 2px rgba(0,255,255,0.2);
+}
+.hero-card-photo-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
 }
 .hero-card p {
+    font-family: var(--font-b);
     font-size: 0.88rem;
     color: var(--text-muted);
-    font-style: italic;
     line-height: 1.4;
+    font-style: italic;
+    margin-top: 8px;
 }
 
 /* =========================================================
-   MARQUEE
+   TRUST SECTION — "Trusted by 1000+" + logo marquee
    ========================================================= */
-.marquee-section {
-    padding: 30px 0;
-    border-top: 1px solid var(--card-border);
-    border-bottom: 1px solid var(--card-border);
-    overflow: hidden;
-    position: relative;
-}
-/* Faded edge masks */
-.marquee-section::before,
-.marquee-section::after {
-    content: '';
-    position: absolute;
-    top: 0; bottom: 0;
-    width: 100px;
-    z-index: 2;
-    pointer-events: none;
-}
-.marquee-section::before { left: 0; background: linear-gradient(90deg, var(--bg), transparent); }
-.marquee-section::after  { right: 0; background: linear-gradient(-90deg, var(--bg), transparent); }
-
-.marquee-label {
+.trust-section {
+    padding: 60px 40px;
     text-align: center;
-    font-family: var(--font-b);
-    font-size: 0.72rem;
-    letter-spacing: 0.15em;
-    color: var(--text-dim);
-    margin-bottom: 18px;
-    text-transform: uppercase;
+    overflow: hidden;
+}
+.trust-heading {
+    font-family: var(--font-h);
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--text-white);
+    margin-bottom: 30px;
+    letter-spacing: -0.01em;
+}
+.trust-count {
+    color: var(--cyan);
+}
+/* Logo marquee items */
+.logos-inner { gap: 0; }
+.logo-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0 36px;
+    border-right: 1px solid var(--card-border);
+    color: var(--text-muted);
+}
+.logo-item svg { opacity: 0.7; flex-shrink: 0; }
+.logo-text {
+    font-family: var(--font-h);
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    white-space: nowrap;
+    color: var(--text-muted);
 }
 
 .marquee-line { overflow: hidden; }
